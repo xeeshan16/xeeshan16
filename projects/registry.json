@@ -25,5 +25,14 @@
     "start_date": "2026-11-21",
     "end_date": "2026-12-04",
     "summary": "Self-hosted Python/FastAPI + PostgreSQL service that inventories and hashes the scripts your pages load, runs PCI DSS 6.4.3 approvals with a hash-chained audit trail, raises change findings with a JS-aware diff and skimmer heuristics, alerts through signed webhooks from a transactional outbox, ingests CSP reports at volume (buffered or Kafka), suggests and checks CSPs, exports verifiable 6.4.3/11.6.1 evidence, and ships API keys, an SSRF address guard, metrics, traces and an end-to-end-tested Compose stack."
+  },
+  {
+    "repo": "xeeshan16/flag-janitor",
+    "title": "flag-janitor: find stale feature flags and clean them up with verified, reviewable changes",
+    "status": "proposed",
+    "proposed_on": "2026-12-05",
+    "start_date": null,
+    "end_date": null,
+    "summary": "Self-hosted Python/FastAPI + PostgreSQL control plane for feature-flag debt: syncs flag definitions from providers, ingests evaluation telemetry (HTTP or Kafka), finds code references across Python/TypeScript/Java/Go, scores staleness with evidence, and runs human-approved cleanup jobs (deterministic AST transforms, an optional scoped LLM fixer, test and diff gates) that end in a reviewable branch or PR."
   }
 ]
